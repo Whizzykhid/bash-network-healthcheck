@@ -1,0 +1,35 @@
+SERVER INFORMATION
+================================
+Hostname: WhizzyBoy
+Current User: whizzy
+Date and Time: Sun Jun  7 15:02:36 WAT 2026
+
+NETWORK INFORMATION
+================================
+IP Address: 172.29.255.157
+Default Gateway: 172.29.240.1
+DNS Server: 10.255.255.254
+
+INTERNET CONNECTIVITY CHECK
+================================
+Target: 8.8.8.8
+Internet Connectivity: DOWN
+
+DNS RESOLUTION CHECK
+================================
+Target: google.com
+DNS Resolution: FAILED
+
+WEBSITE AVAILABILITY CHECK
+================================
+google.com : UP
+github.com : UP
+amazon.com : UP
+
+HEALTH CHECK SUMMARY
+================================
+Internet Connectivity: DOWN
+DNS Resolution: FAILED
+Report Generated: Sun Jun  7 15:02:44 WAT 2026
+
+Overall Status: ISSUES DETECTED
